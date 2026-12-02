@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: PingFPS
+## Notes: Mostra o ping (MS) junto do contador de FPS do Ctrl+R.
+## Version: 1.0
+
+PingFPS.lua
